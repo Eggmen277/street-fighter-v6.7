@@ -1,0 +1,5 @@
+{
+  "name": "Epic Fighters Arena",
+  "description": "A street-fighter inspired game built with React and TypeScript, featuring a dynamic character selection screen and canvas-based gameplay. Choose from a roster of unique fighters and battle it out in a vibrant arena.",
+  "requestFramePermissions": []
+}
